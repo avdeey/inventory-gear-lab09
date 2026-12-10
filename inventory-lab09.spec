@@ -37,5 +37,5 @@ Small inventory program demonstrating gettext localization and plural forms.
 %_datadir/locale/*/LC_MESSAGES/inventory-lab09.mo
 
 %changelog
-* Fri Dec 11 2026 Avdeeva <avdeeva@altlinux.org> 1.0-alt1
+* Thu Dec 10 2026 Avdeeva <avdeeva@altlinux.org> 1.0-alt1
 - Initial localized build.
